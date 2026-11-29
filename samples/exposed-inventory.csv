@@ -1,0 +1,4 @@
+name,fuxa_version,nodered_enabled,guest_token_issuance,network_exposure
+plant-a-hmi-01,1.3.2-2809,true,true,internet
+plant-a-hmi-02,1.3.2-2809,true,unknown,lan-only
+plant-b-hmi-01,1.3.2-2809,true,false,lan-only
