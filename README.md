@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the FUXA SCADA/HMI checker, built by OVIA from the CVE watch: a local, offline checker for the frangoteam FUXA vulnerability cluster published by Cisco Talos, headed by CVE-2026-42922 at CVSS 9.8. Verdicts come only from facts the operator supplies, and nothing supplied to the checker leaves the machine.
 
