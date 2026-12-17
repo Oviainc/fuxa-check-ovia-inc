@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo ello gestionado de principio a fin.
 
 Este repositorio contiene el verificador FUXA SCADA/HMI, construido por OVIA a partir de la vigilancia CVE: un verificador local y sin conexión para el conjunto de vulnerabilidades de frangoteam FUXA publicado por Cisco Talos, encabezado por CVE-2026-42922 con CVSS 9.8. Los veredictos provienen únicamente de los datos que suministra el operador, y nada de lo suministrado al verificador sale de la máquina.
 
