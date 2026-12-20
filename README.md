@@ -1,5 +1,21 @@
 # FUXA Check, an OVIA original
 
+Check FUXA SCADA and HMI installations against CVE-2026-42922 and the Cisco Talos FUXA vulnerability cluster, from supplied facts or an inventory file.
+
+Sample output, single-instance mode on an exposed instance:
+
+```text
+Instance: plant-a-hmi-01
+CVE: CVE-2026-42922 (FUXA Node-RED authorization bypass)
+VERDICT: EXPOSED
+Chain: Chain step confirmed on supplied facts: /api/heartbeat guest
+token issuance is enabled or observed, so the unauthenticated entry
+point of the published chain is open -- an unauthenticated user can
+mint a guest JWT and present the token to /nodered.
+```
+
+Run it: `python3 fuxa_check.py --version 1.3.2-2809 --nodered true --guest-tokens true --exposure internet --name plant-a-hmi-01`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
